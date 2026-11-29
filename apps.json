@@ -154,6 +154,15 @@
       "icone": "icones/apps/quiz-de-bandeiras.png",
       "versoes": [
         {
+          "versao": "1.1.0",
+          "data": "2026-11-29",
+          "notas": [
+            "Jogadores por nome e ranking dos jogadores do aparelho",
+            "Botão para zerar a pontuação",
+            "Sorteio em baralho: as bandeiras não se repetem até passar por todas do nível"
+          ]
+        },
+        {
           "versao": "1.0.0",
           "data": "2026-11-29",
           "notas": [

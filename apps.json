@@ -142,6 +142,30 @@
         "web": "https://painel-saude-publico.web.app/"
       },
       "cor": "#0F766E"
+    },
+    {
+      "id": "quiz-de-bandeiras",
+      "nome": "Quiz de Bandeiras",
+      "resumo": "As 197 bandeiras do mundo em 5 níveis, do fácil ao impossível.",
+      "descricao": "Quiz com as bandeiras dos 193 países da ONU, mais Vaticano, Palestina, Kosovo e Taiwan, em 5 níveis. A dificuldade sobe nos países escolhidos e nas alternativas: nos níveis altos, as opções erradas são as bandeiras mais parecidas com a certa (calculado pelas cores de cada uma), há perguntas invertidas e cronômetro. Tem Maratona com as 197 e modo Estudar. Funciona offline depois da primeira visita e não coleta nenhum dado.",
+      "categoria": "jogos",
+      "tipo": "pwa",
+      "status": "estavel",
+      "icone": "icones/apps/quiz-de-bandeiras.png",
+      "versoes": [
+        {
+          "versao": "1.0.0",
+          "data": "2026-11-29",
+          "notas": [
+            "Primeira versão: 197 bandeiras, 5 níveis, Maratona e Estudar."
+          ]
+        }
+      ],
+      "acesso": {
+        "web": "https://newtonsanches.github.io/quiz-de-bandeiras/"
+      },
+      "cor": "#0f766e",
+      "codigo": "https://github.com/newtonsanches/quiz-de-bandeiras"
     }
   ]
 }

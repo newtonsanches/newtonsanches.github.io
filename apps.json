@@ -61,6 +61,7 @@
           "versao": "2026.11.29",
           "data": "2026-11-29",
           "notas": [
+            "Firebase: Hosting + Cloud Function em Python e abertura instantânea",
             "Atualiza a cópia local da tabela da CBF (cartões e conferência)",
             "Versão 2.1: motor de combinações (aba Combinações)"
           ]

@@ -58,6 +58,13 @@
       },
       "versoes": [
         {
+          "versao": "2026.11.29",
+          "data": "2026-11-29",
+          "notas": [
+            "Versão 2.1: motor de combinações (aba Combinações)"
+          ]
+        },
+        {
           "versao": "2026.11.22",
           "data": "2026-11-22",
           "notas": [

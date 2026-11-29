@@ -130,10 +130,11 @@ h2.secao { font-size: 20px; margin: 22px 0 12px; }
 .cabeca { display: flex; gap: 18px; align-items: center; }
 .cabeca h1 { margin: 0; font-size: 26px; line-height: 1.2; }
 .cabeca .cat { color: var(--primaria); font-weight: 600; font-size: 14px; margin: 4px 0 6px; }
-.fatos { display: flex; gap: 0; margin: 20px 0; overflow-x: auto; }
-.fato { flex: 1 0 auto; text-align: center; padding: 0 16px; border-left: 1px solid var(--borda); }
+.fatos { display: flex; gap: 0; margin: 20px 0; }
+.fato { flex: 1 1 0; min-width: 0; text-align: center; padding: 0 10px; border-left: 1px solid var(--borda); }
 .fato:first-child { border-left: 0; padding-left: 0; }
-.fato strong { display: block; font-size: 15px; }
+.fato:last-child { padding-right: 0; }
+.fato strong { display: block; font-size: 15px; line-height: 1.25; overflow-wrap: anywhere; }
 .fato span { color: var(--texto-2); font-size: 12px; }
 .acoes { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 8px; }
 .acoes .botao { flex: 1 1 200px; }

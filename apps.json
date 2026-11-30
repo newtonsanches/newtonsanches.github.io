@@ -177,6 +177,30 @@
       },
       "cor": "#0f766e",
       "codigo": "https://github.com/newtonsanches/quiz-de-bandeiras"
+    },
+    {
+      "id": "hub-streamings",
+      "nome": "Hub de Streamings",
+      "resumo": "Busca em todos os streamings e as estreias de cada um, num lugar só.",
+      "descricao": "Digite um filme ou série e abra a busca de cada streaming com um toque, ou veja em qual serviço o título está (JustWatch). Mostra as estreias de Netflix, Prime Video, Disney+, HBO Max, Paramount+, Globoplay, Apple TV, Claro TV+ e Crunchyroll, atualizadas todo dia pelo TMDB. Suas assinaturas (plano, valor e situação) ficam guardadas só no seu aparelho.",
+      "categoria": "utilidades",
+      "tipo": "pwa",
+      "status": "beta",
+      "icone": "icones/apps/hub-streamings.svg",
+      "versoes": [
+        {
+          "versao": "1.0.0",
+          "data": "2026-11-30",
+          "notas": [
+            "Primeira versão: busca em 10 serviços, estreias diárias pelo TMDB e controle das assinaturas no aparelho."
+          ]
+        }
+      ],
+      "acesso": {
+        "web": "https://newtonsanches.github.io/hub-streamings/"
+      },
+      "cor": "#2F4BD8",
+      "codigo": "https://github.com/newtonsanches/hub-streamings"
     }
   ]
 }

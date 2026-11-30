@@ -58,6 +58,13 @@
       },
       "versoes": [
         {
+          "versao": "2026.11.30",
+          "data": "2026-11-30",
+          "notas": [
+            "Firebase: cria o adaptador ASGI no processo que atende (corrige travamento)"
+          ]
+        },
+        {
           "versao": "2026.11.29",
           "data": "2026-11-29",
           "notas": [

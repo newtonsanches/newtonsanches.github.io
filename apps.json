@@ -221,6 +221,15 @@
       "icone": "icones/apps/radar-de-shows.svg",
       "versoes": [
         {
+          "versao": "1.1.0",
+          "data": "2026-12-18",
+          "notas": [
+            "Ídolos com sugestão de grafia enquanto digita",
+            "Cidade escolhida pelo estado (lista do IBGE), com raio em km ou estado inteiro",
+            "Varredura procura cada ídolo pelo nome; shows do Gilberto Gil em 2027"
+          ]
+        },
+        {
           "versao": "1.0.0",
           "data": "2026-12-18",
           "notas": [

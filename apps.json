@@ -252,6 +252,31 @@
       },
       "cor": "#7c3aed",
       "codigo": "https://github.com/newtonsanches/radar-de-shows"
+    },
+    {
+      "id": "radar-de-leiloes",
+      "nome": "Radar de Leilões",
+      "resumo": "Imóveis em leilão e venda direta de fontes oficiais, com triagem dos riscos do edital.",
+      "descricao": "Junta imóveis à venda pela União (VendasGov/SPU), Banco do Brasil, Justiça Federal de SP e Caixa (planilha oficial). Filtra por estado, cidade ou raio em km. Para cada imóvel, separa judicial de extrajudicial e aponta os riscos do edital (ocupação, dívidas de condomínio e IPTU, ações, financiamento), sempre com o trecho que gerou o alerta. Tem funil de acompanhamento, calculadora de custos, IA opcional (Gemini, Claude ou ChatGPT) e avisos no celular. É triagem, não parecer jurídico.",
+      "categoria": "financas",
+      "tipo": "pwa",
+      "status": "beta",
+      "icone": "icones/apps/radar-de-leiloes.svg",
+      "versoes": [
+        {
+          "versao": "1.0.0",
+          "data": "2026-12-20",
+          "notas": [
+            "Primeira versão: VendasGov, Banco do Brasil, Justiça Federal de SP e Caixa por planilha",
+            "Triagem de riscos do edital, funil, custos e avisos no celular"
+          ]
+        }
+      ],
+      "acesso": {
+        "web": "https://newtonsanches.github.io/radar-de-leiloes/"
+      },
+      "cor": "#0f766e",
+      "codigo": "https://github.com/newtonsanches/radar-de-leiloes"
     }
   ]
 }

@@ -213,13 +213,22 @@
     {
       "id": "radar-de-shows",
       "nome": "Radar de Shows",
-      "resumo": "Shows no Brasil com pré-venda, venda geral e parceiros, recomendações pelo seu gosto e um agente que compra no site oficial com a sua aprovação.",
-      "descricao": "Acompanha shows no Brasil com fonte em cada dado: aberturas de pré-venda e venda geral, parceiros de pré-venda (bancos, cartões, operadoras, fã-clubes) e link só para o site oficial da venda. Recomenda pelos seus estilos, ídolos e cidades; coloca as aberturas na agenda do celular; analisa o melhor ingresso (custo real, meia, desconto do parceiro, visão e conforto) e pode chamar uma IA à sua escolha (Gemini grátis, Claude ou ChatGPT). Varredura automática 2 vezes por dia. Com login: sincroniza entre aparelhos, avisa no celular e aciona o agente de compra, que nunca paga sem a sua aprovação no Cofre.",
+      "resumo": "Shows no Brasil com pré-venda, venda geral e parceiros, recomendações pelo seu gosto, notícias dos seus ídolos e lembretes na agenda.",
+      "descricao": "Acompanha shows no Brasil com fonte em cada dado: aberturas de pré-venda e venda geral, parceiros de pré-venda (bancos, cartões, operadoras, fã-clubes) e link só para o site oficial da venda. Recomenda pelos seus estilos, ídolos e cidades (cidade, raio em km ou estado inteiro); coloca as aberturas na agenda do celular; analisa o melhor ingresso (custo real, meia, desconto do parceiro, visão e conforto) e pode chamar uma IA à sua escolha (Gemini grátis, Claude ou ChatGPT). Varredura com IA 2 vezes por dia, procurando cada ídolo pelo nome. Com login Google: sincroniza entre aparelhos, avisa no celular e mostra as notícias dos seus ídolos.",
       "categoria": "lazer",
       "tipo": "pwa",
       "status": "beta",
       "icone": "icones/apps/radar-de-shows.svg",
       "versoes": [
+        {
+          "versao": "1.2.0",
+          "data": "2026-12-20",
+          "notas": [
+            "App público para amigos: shows, varredura com IA, ídolos e agenda",
+            "Agente de compra só para a conta dona; salvar na agenda já pede ao agente para preparar a compra",
+            "Notícias dos ídolos saíram do repositório: ficam no banco e só quem está logado vê as dos próprios ídolos"
+          ]
+        },
         {
           "versao": "1.1.0",
           "data": "2026-12-18",

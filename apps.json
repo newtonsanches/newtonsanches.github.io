@@ -273,6 +273,15 @@
       "icone": "icones/apps/radar-de-leiloes.svg",
       "versoes": [
         {
+          "versao": "1.1.0",
+          "data": "2026-12-24",
+          "notas": [
+            "Login com Google (opcional): cada pessoa guarda o próprio funil, filtros e custos, iguais em todos os aparelhos",
+            "Novo endereço: radar-de-leiloes.web.app (o antigo leva para lá)",
+            "Aviso quando uma fonte bloqueia a varredura; IA tenta de novo quando o modelo está lotado"
+          ]
+        },
+        {
           "versao": "1.0.0",
           "data": "2026-12-20",
           "notas": [
@@ -282,7 +291,7 @@
         }
       ],
       "acesso": {
-        "web": "https://newtonsanches.github.io/radar-de-leiloes/"
+        "web": "https://radar-de-leiloes.web.app/"
       },
       "cor": "#0f766e",
       "codigo": "https://github.com/newtonsanches/radar-de-leiloes"

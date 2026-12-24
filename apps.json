@@ -221,6 +221,15 @@
       "icone": "icones/apps/radar-de-shows.svg",
       "versoes": [
         {
+          "versao": "1.2.2",
+          "data": "2026-12-24",
+          "notas": [
+            "Endereço novo: radardeshows.web.app (o antigo redireciona)",
+            "Entrar com Google já no cadastro, sem apagar o perfil de outro celular",
+            "Ícones para iPhone e Android e correções de segurança no banco"
+          ]
+        },
+        {
           "versao": "1.2.0",
           "data": "2026-12-20",
           "notas": [
@@ -248,7 +257,7 @@
         }
       ],
       "acesso": {
-        "web": "https://codex-radar-de-shows.web.app/"
+        "web": "https://radardeshows.web.app/"
       },
       "cor": "#7c3aed",
       "codigo": "https://github.com/newtonsanches/radar-de-shows"
